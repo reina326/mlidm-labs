@@ -1,0 +1,8 @@
+*.class 
+bin/ 
+target/ 
+.metadata/ 
+.recommenders/ 
+.settings/ 
+.classpath 
+.project 
